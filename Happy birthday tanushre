@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Special Tanushre 🌷</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff6fa5,#ffb6c1,#ffd6e8);
+overflow-x:hidden;
+color:white;
+text-align:center;
+}
+
+.hero{
+padding:70px 20px;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-top:10px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 24px;
+background:white;
+color:#e91e63;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+margin-top:20px;
+}
+
+.section{
+max-width:1000px;
+margin:30px auto;
+padding:25px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(8px);
+border-radius:20px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.polaroid{
+background:white;
+padding:10px;
+border-radius:8px;
+color:black;
+box-shadow:0 0 15px rgba(0,0,0,.2);
+transition:.3s;
+}
+
+.polaroid:hover{
+transform:scale(1.05);
+}
+
+.polaroid img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:5px;
+}
+
+#gift{
+font-size:100px;
+cursor:pointer;
+}
+
+#giftMessage{
+display:none;
+font-size:1.3rem;
+margin-top:20px;
+}
+
+.rose{
+position:fixed;
+top:-20px;
+font-size:25px;
+animation:fall linear infinite;
+z-index:999;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+}
+
+.cake{
+font-size:120px;
+}
+
+#letter{
+white-space:pre-wrap;
+text-align:left;
+line-height:1.8;
+}
+
+.reason{
+padding:8px;
+}
+
+footer{
+padding:40px;
+font-size:1.2rem;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<h1>❤️ For My Special Tanushre 🌷 ❤️</h1>
+<p>Happy Birthday Gunu🌷 🎂</p>
+
+<a class="btn"
+href="https://youtu.be/kPhpHvnnn0Q?si=aWNywpSGaG__DThj"
+target="_blank">
+🎵 Play Our Song
+</a>
+</div>
+
+<div class="section">
+<h2>🎁 Open Your Surprise</h2>
+<div id="gift">🎁</div>
+<p id="giftMessage">
+Gunu🌷, aap meri life ke sabse special logon me se ek hain ❤️
+</p>
+</div>
+
+<div class="section">
+<h2>📅 Our Special Day</h2>
+<p>
+12 May ❤️
+The day our relationship started and became a beautiful memory.
+</p>
+</div>
+
+<div class="section">
+<h2>📸 Our Memories</h2>
+
+<div class="gallery">
+
+<div class="polaroid">
+<img src="photo1.jpg">
+<p>Beautiful Smile ❤️</p>
+</div>
+
+<div class="polaroid">
+<img src="photo2.jpg">
+<p>My Gunu🌷</p>
+</div>
+
+<div class="polaroid">
+<img src="photo3.jpg">
+<p>Special Memory ✨</p>
+</div>
+
+<div class="polaroid">
+<img src="photo4.jpg">
+<p>Birthday Girl 🎂</p>
+</div>
+
+<div class="polaroid">
+<img src="photo5.jpg">
+<p>Lovely Moment 💖</p>
+</div>
+
+<div class="polaroid">
+<img src="photo6.jpg">
+<p>Forever Smile 🌹</p>
+</div>
+
+<div class="polaroid">
+<img src="photo7.jpg">
+<p>Most Precious 🌷</p>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>💌 Tap To Read My Letter</h2>
+<button onclick="startLetter()">
+Open Letter ❤️
+</button>
+
+<p id="letter"></p>
+</div>
+
+<div class="section">
+<h2>❤️ Why You're Special</h2>
+
+<p class="reason">🌷 Your smile</p>
+<p class="reason">🌷 Your kindness</p>
+<p class="reason">🌷 Your caring nature</p>
+<p class="reason">🌷 Your beautiful heart</p>
+<p class="reason">🌷 Your support</p>
+<p class="reason">🌷 Your innocence</p>
+<p class="reason">🌷 Your presence</p>
+<p class="reason">🌷 Your laugh</p>
+<p class="reason">🌷 Everything about you</p>
+
+</div>
+
+<div class="section">
+<h2>🍫 Chocolates For You</h2>
+<h1>🍫🍫🍫🍫🍫🍫🍫</h1>
+</div>
+
+<div class="section">
+<h2>💖 100 Reasons Why You're Special</h2>
+<p>
+1. Your smile ❤️<br>
+2. Your heart ❤️<br>
+3. Your kindness ❤️<br>
+4. Your support ❤️<br>
+5. Your nature ❤️<br>
+...<br>
+100. Because you're Tanushre 🌷
+</p>
+</div>
+
+<div class="section">
+<h2>🕯️ Birthday Cake</h2>
+<div class="cake">🎂</div>
+<p>Make a wish and smile ✨</p>
+</div>
+
+<footer>
+<h2>
+Happy Birthday My Dear Gunu🌷 ❤️
+</h2>
+
+<p>
+With lots of respect, care and best wishes
+</p>
+
+<h2>
+— Kalyan ❤️
+</h2>
+</footer>
+
+<script>
+
+for(let i=0;i<60;i++){
+
+let rose=document.createElement("div");
+
+rose.className="rose";
+
+rose.innerHTML="🌹";
+
+rose.style.left=Math.random()*100+"vw";
+
+rose.style.animationDuration=
+(5+Math.random()*8)+"s";
+
+document.body.appendChild(rose);
+
+}
+
+document
+.getElementById("gift")
+.onclick=function(){
+
+document
+.getElementById("giftMessage")
+.style.display="block";
+
+};
+
+const letter=`
+
+Dear Tanushre,
+
+Happy Birthday 🌷
+
+Aaj ka din bahut special hai, kyunki aaj uss insaan ka birthday hai jo mere liye bahut important hai.
+
+Main bas itna kehna chahta hoon ki aap hamesha khush rahen, muskurati rahen aur aapke saare sapne poore hon.
+
+Aapki smile bahut pyari hai aur aapki khushi mere liye hamesha important rahegi.
+
+Gunu🌷, shayad main har baar apni feelings perfect words me nahi bata pata, lekin dil se aapke liye respect, care aur best wishes hamesha rahengi.
+
+Thank you for every memory.
+
+Happy Birthday once again ❤️
+
+— Kalyan
+
+`;
+
+let i=0;
+
+function startLetter(){
+
+const el=document.getElementById("letter");
+
+if(el.innerHTML.length>0)return;
+
+function type(){
+
+if(i<letter.length){
+
+el.innerHTML+=letter.charAt(i);
+
+i++;
+
+setTimeout(type,35);
+
+}
+
+}
+
+type();
+
+}
+
+window.onload=()=>{
+
+setTimeout(()=>{
+
+alert("🎂 Happy Birthday Gunu🌷 ❤️");
+
+},1000);
+
+};
+
+</script>
+
+</body>
+</html>
